@@ -1,16 +1,61 @@
-# profile_card
+# 📱 Profile Card App
 
-A new Flutter project.
+Une application Flutter simple permettant d'afficher une carte de profil moderne et responsive.  
+Ce mini-projet met en avant la maîtrise des widgets de base, la gestion de la mise en page, ainsi que l’utilisation d’images et d’icônes dans Flutter.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📸 Screenshots de l’application
 
-A few resources to get you started if this is your first Flutter project:
+![profile_card](https://github.com/user-attachments/assets/74d801e0-4f40-4889-8911-76323ac67b81)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🎯 Objectif du projet
+
+Ce projet vise à :
+
+- comprendre la structure d’une interface Flutter simple,
+- manipuler les widgets de disposition (`Column`, `Row`, `Padding`, `Container`…),
+- afficher une carte de profil élégante,
+- démontrer la capacité à créer une UI propre et structurée.
+
+---
+
+## 🛠️ Fonctionnalités
+
+- Affichage d'une image de profil circulaire  
+- Informations utilisateur (nom, rôle, contact…)  
+- Carte avec design clean et moderne  
+- Utilisation d’icônes Flutter  
+- Responsive layout (s’adapte aux différentes tailles d’écran)
+
+---
+
+## 🔧 Technologies utilisées
+
+- **Flutter** 3.x
+- **Dart**
+- Widgets matériels et personnalisés pour la mise en page
+- Assets locaux (images, icônes)
+
+---
+
+## 🚀 Installation et exécution
+
+1. Cloner le dépôt :
+```bash
+git clone https://github.com/username/profile-card-app.git
+```
+
+2. Installer les dépendances :
+```bash
+flutter pub get
+```
+
+3. Lancer l’application :
+```bash
+flutter run
+```
+
+
